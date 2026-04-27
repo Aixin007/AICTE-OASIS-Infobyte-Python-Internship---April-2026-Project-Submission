@@ -1,0 +1,118 @@
+{
+  "general": [
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 RoseAnne joined the room.",
+      "ts": "20:21:36"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 BlackAmo joined the room.",
+      "ts": "20:24:05"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 RoseAnne left.",
+      "ts": "20:24:58"
+    },
+    {
+      "type": "message",
+      "room": "general",
+      "username": "BlackAmo",
+      "text": "wqqq\\\\qqQq/clear",
+      "ts": "20:31:15"
+    },
+    {
+      "type": "message",
+      "room": "general",
+      "username": "BlackAmo",
+      "text": "\u2764\ufe0f\u2764\ufe0f",
+      "ts": "20:31:39"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 BlackAmo disconnected.",
+      "ts": "20:34:20"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 Anna joined the room.",
+      "ts": "21:12:20"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 Amy joined the room.",
+      "ts": "21:12:57"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 Amy left.",
+      "ts": "21:13:59"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 Alice joined the room.",
+      "ts": "21:15:46"
+    },
+    {
+      "type": "media",
+      "room": "general",
+      "username": "Alice",
+      "filename": "Photo.png",
+      "mime": "image/png",
+      "data": "<binary>",
+      "ts": "21:18:46"
+    },
+    {
+      "type": "message",
+      "room": "general",
+      "username": "Alice",
+      "text": "hi \u2764\ufe0f",
+      "ts": "21:20:00"
+    },
+    {
+      "type": "message",
+      "room": "general",
+      "username": "Alice",
+      "text": "(\uff61\u25d5\u203f\u25d5\uff61) \u0295\u2022\u0301\u1d25\u2022\u0300\u0294 (\u273f\u25e0\u203f\u25e0)",
+      "ts": "21:21:32"
+    },
+    {
+      "type": "system",
+      "room": "general",
+      "text": "\u2726 Alice disconnected.",
+      "ts": "21:22:20"
+    }
+  ],
+  "dev": [
+    {
+      "type": "system",
+      "room": "dev",
+      "text": "\u2726 RoseAnne joined.",
+      "ts": "20:24:58"
+    },
+    {
+      "type": "media",
+      "room": "dev",
+      "username": "RoseAnne",
+      "filename": "avatar.jpg",
+      "mime": "image/jpeg",
+      "data": "<binary>",
+      "ts": "20:27:50"
+    },
+    {
+      "type": "system",
+      "room": "dev",
+      "text": "\u2726 Amy joined.",
+      "ts": "21:13:59"
+    }
+  ]
+}

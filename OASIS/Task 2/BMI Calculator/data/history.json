@@ -1,0 +1,140 @@
+[
+  {
+    "weight_kg": 63,
+    "height_m": 1.7,
+    "age": 20,
+    "sex": "female",
+    "activity": "moderate",
+    "waist_cm": 69,
+    "result": {
+      "bf_category": "Fitness",
+      "bmi": 21.7993,
+      "bmr": {
+        "average": 1445.9,
+        "harris_benedict": 1470.2,
+        "katch_mcardle": 1435.9,
+        "mifflin": 1431.5
+      },
+      "body_fat": {
+        "ci_high": 30.74,
+        "ci_low": 12.6,
+        "cun_bae": 15.14,
+        "deurenberg": 25.36,
+        "jackson_pollock": 24.5,
+        "mean": 21.67,
+        "std": 4.63
+      },
+      "calorie_targets": {
+        "fast_loss": 1491,
+        "gain": 2741,
+        "loss": 1741,
+        "maintain": 2241,
+        "mild_gain": 2491,
+        "mild_loss": 1991
+      },
+      "category": {
+        "category": "Normal Weight",
+        "color": "#00b894",
+        "risk": "Low"
+      },
+      "healthy_range": {
+        "max_kg": 71.96,
+        "min_kg": 53.46
+      },
+      "ibw": {
+        "devine": 61.44,
+        "hamwi": 60.64,
+        "mean": 61.34,
+        "miller": 62.52,
+        "robinson": 60.78,
+        "std": 0.74
+      },
+      "lean_mass": {
+        "fat_kg": 13.65,
+        "lean_kg": 49.35
+      },
+      "tdee": 2241.1,
+      "waist_height": {
+        "ratio": 0.4059,
+        "risk": "Healthy"
+      },
+      "weight_delta": {
+        "to_gain_kg": 0,
+        "to_lose_kg": 0,
+        "weeks_moderate": 0
+      }
+    },
+    "name": "Annika",
+    "id": 1777212803953,
+    "timestamp": "2026-04-26T19:43:23.953247"
+  },
+  {
+    "weight_kg": 61,
+    "height_m": 1.65,
+    "age": 21,
+    "sex": "female",
+    "activity": "very_active",
+    "waist_cm": 69,
+    "result": {
+      "bf_category": "Fitness",
+      "bmi": 22.4059,
+      "bmr": {
+        "average": 1398.4,
+        "harris_benedict": 1431.9,
+        "katch_mcardle": 1388,
+        "mifflin": 1375.2
+      },
+      "body_fat": {
+        "ci_high": 31.55,
+        "ci_low": 13.93,
+        "cun_bae": 16.4,
+        "deurenberg": 26.32,
+        "jackson_pollock": 25.5,
+        "mean": 22.74,
+        "std": 4.5
+      },
+      "calorie_targets": {
+        "fast_loss": 1662,
+        "gain": 2912,
+        "loss": 1912,
+        "maintain": 2412,
+        "mild_gain": 2662,
+        "mild_loss": 2162
+      },
+      "category": {
+        "category": "Normal Weight",
+        "color": "#00b894",
+        "risk": "Low"
+      },
+      "healthy_range": {
+        "max_kg": 67.79,
+        "min_kg": 50.37
+      },
+      "ibw": {
+        "devine": 56.91,
+        "hamwi": 56.31,
+        "mean": 57.62,
+        "miller": 59.85,
+        "robinson": 57.43,
+        "std": 1.34
+      },
+      "lean_mass": {
+        "fat_kg": 13.87,
+        "lean_kg": 47.13
+      },
+      "tdee": 2412.2,
+      "waist_height": {
+        "ratio": 0.4182,
+        "risk": "Healthy"
+      },
+      "weight_delta": {
+        "to_gain_kg": 0,
+        "to_lose_kg": 0,
+        "weeks_moderate": 0
+      }
+    },
+    "name": "Annika",
+    "id": 1777210819405,
+    "timestamp": "2026-04-26T19:10:19.405578"
+  }
+]
